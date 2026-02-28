@@ -28,6 +28,7 @@ replay_pid*
 
 # Android / Gradle
 .gradle/
+gradle/daemon/
 build/
 local.properties
 *.hprof
