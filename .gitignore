@@ -32,7 +32,9 @@ gradle/daemon/
 build/
 local.properties
 *.hprof
-.idea/
+.idea/workspace.xml
+.idea/caches/
+.idea/shelf/
 *.iml
 /captures
 .externalNativeBuild
