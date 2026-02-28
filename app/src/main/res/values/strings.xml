@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عمر من</string>
+    <string name="birth_date">تاریخ تولد</string>
+    <string name="life_expectancy">طول عمر فرضی</string>
+    <string name="years">سال</string>
+    <string name="display_mode">نحوه نمایش</string>
+    <string name="weeks">هفته‌ها</string>
+    <string name="days">روزها</string>
+    <string name="months">ماه‌ها</string>
+    <string name="years_display">سال‌ها</string>
+    <string name="calendar_type">نوع تقویم</string>
+    <string name="persian">شمسی</string>
+    <string name="gregorian">میلادی</string>
+    <string name="save">ذخیره</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="settings">تنظیمات</string>
+    <string name="lived_time">زمان سپری شده</string>
+    <string name="remaining_time">زمان باقی‌مانده</string>
+    <string name="select_birth_date">انتخاب تاریخ تولد</string>
+    <string name="select_life_expectancy">انتخاب طول عمر فرضی</string>
+    <string name="data_saved">اطلاعات ذخیره شد</string>
+    <string name="error_saving">خطا در ذخیره اطلاعات</string>
+    <string name="image_saved">تصویر ذخیره شد</string>
+    <string name="error_saving_image">خطا در ذخیره تصویر</string>
+    <string name="share_image">اشتراک‌گذاری تصویر</string>
+    <string name="export_image">خروجی تصویری</string>
+</resources> 
